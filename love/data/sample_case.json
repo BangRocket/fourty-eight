@@ -1,0 +1,483 @@
+{
+	"blocks": [
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [],
+			"id": "block_01",
+			"is_unlocked": true,
+			"keywords": [
+				"park",
+				"Lily",
+				"3 PM",
+				"swings",
+				"phone"
+			],
+			"text": "I was at the park with Lily around 3 PM. She was on the swings. I turned away for just a moment to answer my phone.",
+			"true_order": 0,
+			"true_speaker": "mother",
+			"unlock_condition": "",
+			"unlock_triggers": []
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [],
+			"id": "block_02",
+			"is_unlocked": true,
+			"keywords": [
+				"park",
+				"woman",
+				"child",
+				"phone",
+				"afternoon"
+			],
+			"text": "I saw a woman and a child at the park that afternoon. The woman seemed distracted, pacing and talking on her phone.",
+			"true_order": 1,
+			"true_speaker": "neighbor",
+			"unlock_condition": "",
+			"unlock_triggers": []
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [],
+			"id": "block_03",
+			"is_unlocked": true,
+			"keywords": [
+				"Lily",
+				"school",
+				"three days",
+				"teacher"
+			],
+			"text": "Lily hadn't been to school in three days before the incident. Her teacher called but nobody answered.",
+			"true_order": 2,
+			"true_speaker": "teacher",
+			"unlock_condition": "",
+			"unlock_triggers": [
+				"cond_school_mentioned"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [
+				"park",
+				"Lily"
+			],
+			"id": "block_04",
+			"is_unlocked": false,
+			"keywords": [
+				"Lily",
+				"gone",
+				"swing",
+				"screamed"
+			],
+			"text": "When I looked back, Lily was gone. The swing was still moving. I screamed her name but there was no answer.",
+			"true_order": 3,
+			"true_speaker": "mother",
+			"unlock_condition": "cond_park_lily",
+			"unlock_triggers": [
+				"cond_disappearance_known"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [
+				"screamed"
+			],
+			"id": "block_05",
+			"is_unlocked": false,
+			"keywords": [
+				"screaming",
+				"3:30",
+				"running",
+				"street"
+			],
+			"text": "I heard a woman screaming from the park around 3:30. By the time I got to my window, I saw her running toward the street.",
+			"true_order": 4,
+			"true_speaker": "neighbor",
+			"unlock_condition": "cond_screamed",
+			"unlock_triggers": []
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [
+				"school",
+				"three days"
+			],
+			"id": "block_06",
+			"is_unlocked": false,
+			"keywords": [
+				"Marcus",
+				"school",
+				"custody",
+				"agitated"
+			],
+			"text": "The father, Marcus, came to the school the day before asking about custody paperwork. He seemed agitated.",
+			"true_order": 5,
+			"true_speaker": "teacher",
+			"unlock_condition": "cond_school_mentioned",
+			"unlock_triggers": [
+				"cond_father_mentioned",
+				"reveal_father"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "purple",
+			"hashtags": [],
+			"id": "block_07",
+			"is_unlocked": false,
+			"keywords": [
+				"Marcus",
+				"separated",
+				"supervision"
+			],
+			"required_evidence": "marcus",
+			"text": "I hadn't seen Marcus in weeks. We were separated. He wasn't supposed to be near Lily without supervision.",
+			"true_order": 6,
+			"true_speaker": "mother",
+			"unlock_condition": "cond_father_mentioned",
+			"unlock_triggers": [
+				"reveal_mother",
+				"cond_custody_known"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "blue",
+			"hashtags": [
+				"afternoon",
+				"park"
+			],
+			"id": "block_08",
+			"is_unlocked": false,
+			"keywords": [
+				"older man",
+				"dog",
+				"man",
+				"playground",
+				"3:15"
+			],
+			"text": "An older man was in the park that day too. He walks his dog there every afternoon. He saw a man near the playground around 3:15.",
+			"true_order": 7,
+			"true_speaker": "detective",
+			"unlock_condition": "cond_park_afternoon",
+			"unlock_triggers": [
+				"reveal_neighbor"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "yellow",
+			"hashtags": [],
+			"id": "block_09",
+			"is_unlocked": false,
+			"keywords": [
+				"man",
+				"swings",
+				"girl",
+				"smiled",
+				"hand"
+			],
+			"text": "Yes, I saw a man approach the swings. He was talking to the little girl. She seemed to know him. She smiled and took his hand.",
+			"true_order": 8,
+			"true_speaker": "neighbor",
+			"unlock_condition": "cond_neighbor_timeline",
+			"unlock_triggers": [
+				"cond_abduction_detail"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "purple",
+			"hashtags": [],
+			"id": "block_10",
+			"is_unlocked": false,
+			"keywords": [
+				"phone records",
+				"Sofia",
+				"divorce lawyer",
+				"22 minutes"
+			],
+			"required_evidence": "22",
+			"text": "Phone records show Sofia was on a call with a divorce lawyer for 22 minutes. She couldn't have been watching Lily.",
+			"true_order": 9,
+			"true_speaker": "detective",
+			"unlock_condition": "cond_custody_known",
+			"unlock_triggers": [
+				"cond_phone_evidence"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "yellow",
+			"hashtags": [],
+			"id": "block_11",
+			"is_unlocked": false,
+			"keywords": [
+				"Marcus",
+				"car",
+				"traffic camera",
+				"3:12 PM",
+				"work"
+			],
+			"text": "Marcus's car was on a traffic camera two blocks from the park at 3:12 PM. He told us he was at work all day.",
+			"true_order": 10,
+			"true_speaker": "detective",
+			"unlock_condition": "cond_composite_final",
+			"unlock_triggers": [
+				"cond_case_cracked"
+			]
+		},
+		{
+			"assigned_speaker": "",
+			"block_type": "yellow",
+			"hashtags": [],
+			"id": "block_12",
+			"is_unlocked": false,
+			"keywords": [
+				"Lily",
+				"found",
+				"mother's house",
+				"protecting"
+			],
+			"text": "Lily was found safe at Marcus's mother's house the next morning. He said he was protecting her. But from what?",
+			"true_order": 11,
+			"true_speaker": "detective",
+			"unlock_condition": "cond_case_cracked",
+			"unlock_triggers": []
+		}
+	],
+	"case_info": {
+		"description": "A child vanished from a quiet neighborhood park.",
+		"title": "The Disappearance at Willowbrook"
+	},
+	"characters": [
+		{
+			"color": "#6B8FCC",
+			"display_name": "Det. Mara Chen",
+			"id": "detective",
+			"is_revealed": true,
+			"portrait_path": "",
+			"redacted_name": "The Detective",
+			"reveal_condition": "",
+			"title": "Lead Investigator"
+		},
+		{
+			"color": "#CC6B8F",
+			"display_name": "Sofia Reyes",
+			"id": "mother",
+			"is_revealed": false,
+			"portrait_path": "",
+			"redacted_name": "Unknown Woman",
+			"reveal_condition": "reveal_mother",
+			"title": "The Mother"
+		},
+		{
+			"color": "#8FCC6B",
+			"display_name": "Harold Finch",
+			"id": "neighbor",
+			"is_revealed": false,
+			"portrait_path": "",
+			"redacted_name": "Elderly Man",
+			"reveal_condition": "reveal_neighbor",
+			"title": "The Neighbor"
+		},
+		{
+			"color": "#CC8F6B",
+			"display_name": "Diane Polk",
+			"id": "teacher",
+			"is_revealed": true,
+			"portrait_path": "",
+			"redacted_name": "School Staff",
+			"reveal_condition": "",
+			"title": "The Teacher"
+		},
+		{
+			"color": "#8F6BCC",
+			"display_name": "Marcus Reyes",
+			"id": "father",
+			"is_revealed": false,
+			"portrait_path": "",
+			"redacted_name": "Unknown Man",
+			"reveal_condition": "reveal_father",
+			"title": "The Father"
+		}
+	],
+	"conditions": [
+		{
+			"description": "Connected park and Lily keywords",
+			"id": "cond_park_lily",
+			"required_keywords": [
+				"park",
+				"Lily"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Found the scream testimony",
+			"id": "cond_screamed",
+			"required_keywords": [
+				"screamed"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "School connection discovered",
+			"id": "cond_school_mentioned",
+			"required_keywords": [
+				"school",
+				"Lily"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Park afternoon timeline",
+			"id": "cond_park_afternoon",
+			"required_keywords": [
+				"park",
+				"afternoon"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Father involvement discovered",
+			"id": "cond_father_mentioned",
+			"required_keywords": [
+				"Marcus",
+				"custody"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Mother identity revealed",
+			"id": "reveal_mother",
+			"required_keywords": [
+				"Marcus",
+				"separated"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Neighbor identified",
+			"id": "reveal_neighbor",
+			"required_keywords": [
+				"older man",
+				"dog"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Father identified",
+			"id": "reveal_father",
+			"required_keywords": [
+				"Marcus",
+				"agitated"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Custody dispute established",
+			"id": "cond_custody_known",
+			"required_keywords": [
+				"custody",
+				"supervision"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "Neighbor testimony arranged",
+			"id": "cond_neighbor_timeline",
+			"required_blocks_correct": [
+				"block_02",
+				"block_05"
+			],
+			"type": "timeline"
+		},
+		{
+			"description": "Phone record confirmed",
+			"id": "cond_phone_evidence",
+			"required_evidence": "22",
+			"type": "evidence"
+		},
+		{
+			"description": "Witness account of abduction",
+			"id": "cond_abduction_detail",
+			"required_keywords": [
+				"smiled",
+				"hand"
+			],
+			"type": "keyword"
+		},
+		{
+			"description": "All major evidence compiled",
+			"id": "cond_composite_final",
+			"required_conditions": [
+				"cond_phone_evidence",
+				"cond_abduction_detail",
+				"cond_father_mentioned"
+			],
+			"type": "composite"
+		},
+		{
+			"description": "Final evidence placed",
+			"id": "cond_case_cracked",
+			"required_blocks_correct": [
+				"block_11"
+			],
+			"type": "timeline"
+		}
+	],
+	"narratives": [
+		{
+			"id": "intro",
+			"lines": [
+				{
+					"speaker": "detective",
+					"text": "It's been years since I closed my last case. But this one... this one never left me."
+				},
+				{
+					"speaker": "detective",
+					"text": "A child disappeared from a park in broad daylight. Everyone saw something, but nobody saw the same thing."
+				},
+				{
+					"speaker": "detective",
+					"text": "The testimonies are scattered across my desk. Fragments of memory. Half-truths and whole lies."
+				},
+				{
+					"speaker": "detective",
+					"text": "Help me piece it together. Who said what? And when?"
+				}
+			],
+			"next_state": "board",
+			"triggers_on_complete": []
+		},
+		{
+			"id": "ending",
+			"lines": [
+				{
+					"speaker": "detective",
+					"text": "So that's how it happened. Marcus took Lily while Sofia was distracted."
+				},
+				{
+					"speaker": "detective",
+					"text": "He thought he was protecting her. A desperate act in a bitter custody battle."
+				},
+				{
+					"speaker": "detective",
+					"text": "Everyone was lying. But in the end, Lily was safe. Case closed."
+				},
+				{
+					"speaker_name": "",
+					"text": "Thank you for playing the Unsolved Engine demo."
+				}
+			],
+			"next_state": "menu",
+			"triggers_on_complete": []
+		}
+	]
+}
