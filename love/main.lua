@@ -1,9 +1,11 @@
+local Colors = require("src.util.colors")
+
 function love.load()
-    love.graphics.setBackgroundColor(0.12, 0.12, 0.15)
+    love.graphics.setBackgroundColor(Colors.BG)
 end
 
 function love.draw()
-    love.graphics.setColor(1, 1, 1)
+    love.graphics.setColor(Colors.TEXT)
     love.graphics.print("UNSOLVED — LÖVE Engine", 20, 20)
 end
 
