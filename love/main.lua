@@ -1,4 +1,5 @@
 local Colors = require("src.util.colors")
+local EventBus = require("src.event_bus")
 
 function love.load()
     love.graphics.setBackgroundColor(Colors.BG)
